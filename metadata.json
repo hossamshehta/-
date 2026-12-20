@@ -1,0 +1,6 @@
+{
+  "name": "دفتر الالتزامات",
+  "description": "تطبيق شخصي أوفلاين بالكامل لإدارة المصروفات اليومية والجمعيات والأقساط والالتزامات المالية الدورية مع حفظ محلي آمن وقفل برمز سري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
